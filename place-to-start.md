@@ -258,7 +258,7 @@ Environment Variables:
 
 ## 💼 Client Pitch
 
-### **What ProjectFlow Delivers:**
+### **What InventoryFlow Delivers:**
 
 1. **100% Booking Automation** - No more manual scheduling or phone calls
 2. **Zero Double-Bookings** - Intelligent conflict detection prevents errors
